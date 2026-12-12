@@ -1,0 +1,41 @@
+# Variables locales y credenciales
+.env
+.env.*
+!.env.example
+
+# Certificados y claves privadas
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Java y Maven
+**/target/
+*.class
+
+# Angular y Node.js
+**/node_modules/
+**/dist/
+**/.angular/
+npm-debug.log*
+
+# IntelliJ IDEA
+**/.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Archivos locales de ejecución
+**/.local-secrets/
+**/.runtime/
+**/output/
+**/logs/
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
